@@ -47,7 +47,7 @@ jobs:
           subject-digest: "sha256:${{steps.build.outputs.image_sha}}"
           push-to-registry: true
       - name: Run Trivy scanner
-        uses: aquasecurity/trivy-action@0.29.0
+        uses: aquasecurity/trivy-action@0.35.0
         with:
           image-ref: 'ghcr.io/${{github.repository}}:${{ github.sha }}'          
           output: trivy.txt
